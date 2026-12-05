@@ -3,3 +3,6 @@ cppdnd-all.patch
 *.log
 __pycache__/
 *.pyc
+
+# saved games (run.ps1)
+/saves/
